@@ -1,12 +1,12 @@
 {
-  "total": 2990,
+  "total": 2993,
   "platforms": {
-    "bluesky": 1490,
+    "bluesky": 1492,
     "discord": 0,
     "tumblr": 20,
-    "mastodon": 1480,
+    "mastodon": 1481,
     "telegram": 0,
     "reddit": 0
   },
-  "updatedAt": "2026-12-18T03:18:33.027Z"
+  "updatedAt": "2026-12-18T11:47:59.244Z"
 }
